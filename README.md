@@ -1,6 +1,15 @@
 <h1 align="center">Anchal Patil</h1>
+<p align="center">
+  <strong>Full-stack development · Backend systems · Applied AI</strong><br>
+  B.Tech in Computer Science and Engineering · PDPM IIITDM Jabalpur · Class of 2027
+</p>
+<p align="center">
+  <a href="https://my-portfolio-opal-six-14.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/anchal-patil-67b18a299/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:anchalp2005@gmail.com">anchalp2005@gmail.com</a>
+</p>
 
-I'm a Computer Science and Engineering student interested in full-stack development, backend systems, and applied AI. I like figuring out how applications handle tricky cases, from a failed payment to a message consumer restarting halfway through a queue.
+I like building web applications and figuring out what happens when something goes wrong. When should a failed payment be retried? How does a consumer resume reading messages after a restart? Those questions led me to explore payment workflows, message brokers, and database design.
 
 ## 🔭 Current status
 
