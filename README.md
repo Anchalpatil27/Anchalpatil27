@@ -1,48 +1,60 @@
-<h1 align="center">Anchal Patil</h1>
-<p align="center">
-  <strong>Full-stack development · Backend systems · Applied AI</strong><br>
-  B.Tech in Computer Science and Engineering · PDPM IIITDM Jabalpur · Class of 2027
-</p>
-<p align="center">
-  <a href="https://my-portfolio-opal-six-14.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/anchal-patil-67b18a299/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:anchalp2005@gmail.com">anchalp2005@gmail.com</a>
-</p>
+## 👋 Hi — I'm Anchal Patil
 
-I like building web applications and figuring out what happens when something goes wrong. When should a failed payment be retried? How does a consumer resume reading messages after a restart? Those questions led me to explore payment workflows, message brokers, and database design.
+I'm a Computer Science and Engineering student interested in full-stack development, backend systems, and applied AI. I like figuring out how applications handle tricky cases, from a failed payment to a message consumer restarting halfway through a queue.
 
-## Selected projects
+## 🔭 Current status
 
-### [Mini Kafka Broker](https://github.com/Anchalpatil27/Mini-kafka-Message-Broker) · TypeScript, Node.js, Express, Jest
+- Pursuing a B.Tech in Computer Science and Engineering at PDPM IIITDM Jabalpur (2023–2027).
+- Practicing data structures and algorithms in C++ through [LeetCode](https://github.com/Anchalpatil27/DSA), [NeetCode](https://github.com/Anchalpatil27/neetcode-submissions), and [CodeChef](https://www.codechef.com/users/anchal_94).
+- Volunteering with The Jagriti Club.
 
-A single-node message broker that lets consumer groups read the same topic at different speeds. It stores messages and offsets on disk, supports batch reads and long polling, and includes [unit and integration tests](https://github.com/Anchalpatil27/Mini-kafka-Message-Broker/tree/main/tests).
+## 🧰 Tech stack & tools
 
-### [FieldWork](https://github.com/Anchalpatil27/Fieldwork) · Next.js, TypeScript, PostgreSQL, Stripe
+- **Languages** · TypeScript · JavaScript · Python · C++ · SQL · Dart
+- **Frameworks & libraries** · React · Next.js · Express · FastAPI · Tailwind CSS · Flutter
+- **Databases & search** · PostgreSQL · MongoDB · Redis · Milvus · FAISS
+- **Backend & infrastructure** · Node.js · Kafka · WebSockets · Docker · Git · Jest
+- **Applied AI** · Retrieval-augmented generation · Vector search · Sentiment analysis
 
-A drag-and-drop form builder for bookings, payments, and email automations. Customers can pay through a form, while workspace owners can subscribe to premium features. [Explore the access-control tests](https://github.com/Anchalpatil27/Fieldwork/blob/main/tests/entitlements.test.ts).
+## 🚀 Selected Projects
 
-### [REVIVE](https://github.com/Anchalpatil27/REVIVE_PROJECT) · TypeScript, payment simulation
+**[FieldWork — Form builder and booking platform](https://github.com/Anchalpatil27/Fieldwork)**
 
-A console for investigating failed payments. It scores each case, checks retry limits, and records the proposed action and simulated outcome in an audit trail. The demo runs on synthetic data without an API key or database.
+- **What** — A drag-and-drop form builder with appointment scheduling, payments, and automated emails.
+- **Impact** — Businesses can collect one-time payments through forms while managing their own workspace subscriptions separately. [Access-control tests](https://github.com/Anchalpatil27/Fieldwork/blob/main/tests/entitlements.test.ts) cover which features each plan unlocks.
+- **Tech** — TypeScript · Next.js · PostgreSQL · Stripe
 
-### [College Handbook Q&A](https://github.com/Anchalpatil27/RAG_PROJECT) · Python, FastAPI, FAISS
+**[Mini Kafka Broker — Message delivery and persistence](https://github.com/Anchalpatil27/Mini-kafka-Message-Broker)**
 
-A question-answering tool for students. It indexes a handbook PDF, retrieves passages relevant to a question, and uses them as context for the generated answer.
+- **What** — A single-node message broker with topics, consumer groups, batch reads, and long polling.
+- **Impact** — Each consumer group can read at its own pace and resume from a saved position after a restart. [Unit and integration tests](https://github.com/Anchalpatil27/Mini-kafka-Message-Broker/tree/main/tests) cover the broker and its API.
+- **Tech** — TypeScript · Node.js · Express · Jest
 
-## Technical skills
+**[College Handbook Q&A — Document search](https://github.com/Anchalpatil27/RAG_PROJECT)**
 
-| Area | Tools and techniques |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, C++, SQL, Dart |
-| Web and mobile | React, Next.js, Tailwind CSS, Flutter |
-| Backend and testing | Node.js, Express, FastAPI, REST APIs, WebSockets, Jest |
-| Data and infrastructure | PostgreSQL, MongoDB, Redis, Kafka, Docker, Git |
-| Applied AI | Retrieval-augmented generation, vector search, FAISS, sentiment analysis |
+- **What** — A question-answering app that indexes a college handbook and retrieves passages relevant to each question.
+- **Impact** — Students can ask questions in everyday language and get an answer based on the handbook without searching the full PDF manually.
+- **Tech** — Python · FastAPI · FAISS · HTML
 
-## More of my work
+## 💡 What I enjoy working on
 
-- **Systems** · [Database architecture lab](https://github.com/Anchalpatil27/database-layering) explores 11 stages of database scaling, from a single instance to sharding and regional routing.
-- **Data and AI** · [E-commerce funnel analysis](https://github.com/Anchalpatil27/ecommerce_funnel_analysis) tracks checkout drop-offs by device. [Multi-agent content platform](https://github.com/Anchalpatil27/multi-agentic-ai) connects moderation and sentiment services through Kafka.
-- **Mobile** · [Wellnest](https://github.com/Anchalpatil27/DocuCare-AI) is a Flutter prototype for organizing health documents and appointment reminders.
+- Exploring how caching, replication, and sharding change [database design](https://github.com/Anchalpatil27/database-layering).
+- Designing retry rules and audit trails for [simulated payment failures](https://github.com/Anchalpatil27/REVIVE_PROJECT).
+- Connecting [AI services through Kafka](https://github.com/Anchalpatil27/multi-agentic-ai) for content moderation and sentiment analysis.
+- Building [analytics dashboards](https://github.com/Anchalpatil27/ecommerce_funnel_analysis) that show where shoppers leave checkout.
 
-I practice algorithms in C++ through [LeetCode](https://github.com/Anchalpatil27/DSA), [NeetCode](https://github.com/Anchalpatil27/neetcode-submissions), and [CodeChef](https://www.codechef.com/users/anchal_94). Outside of coding, I volunteer with The Jagriti Club.
+## 📂 GitHub highlights
+
+- [19 public repositories](https://github.com/Anchalpatil27?tab=repositories), including 16 non-fork repositories.
+- [150+ problems](https://github.com/Anchalpatil27/DSA) in my C++ practice collection.
+- [11 database architecture examples](https://github.com/Anchalpatil27/database-layering), from a single database to regional routing.
+
+## 📫 Contact & links
+
+- **Email** · [anchalp2005@gmail.com](mailto:anchalp2005@gmail.com)
+- **Portfolio** · [my-portfolio-opal-six-14.vercel.app](https://my-portfolio-opal-six-14.vercel.app)
+- **LinkedIn** · [Anchal Patil](https://www.linkedin.com/in/anchal-patil-67b18a299/)
+
+## 🤝 Want to collaborate?
+
+I'm especially interested in projects involving backend reliability, developer tools, or AI-powered search. If you're hiring or looking for a collaborator, [send me a note](mailto:anchalp2005@gmail.com) about what you're building.
