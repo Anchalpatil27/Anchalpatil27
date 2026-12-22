@@ -15,7 +15,6 @@ I like building web applications and figuring out what happens when something go
 
 - Pursuing a B.Tech in Computer Science and Engineering at PDPM IIITDM Jabalpur (2023–2027).
 - Practicing data structures and algorithms in C++ through [LeetCode](https://github.com/Anchalpatil27/DSA), [NeetCode](https://github.com/Anchalpatil27/neetcode-submissions), and [CodeChef](https://www.codechef.com/users/anchal_94).
-- Volunteering with The Jagriti Club.
 
 ## 🧰 Tech stack & tools
 
