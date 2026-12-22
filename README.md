@@ -1,4 +1,4 @@
-## 👋 Hi — I'm Anchal Patil
+<h1 align="center">Anchal Patil</h1>
 
 I'm a Computer Science and Engineering student interested in full-stack development, backend systems, and applied AI. I like figuring out how applications handle tricky cases, from a failed payment to a message consumer restarting halfway through a queue.
 
