@@ -32,17 +32,23 @@ I like building web applications and figuring out what happens when something go
 - **Impact** — Businesses can collect one-time payments through forms while managing their own workspace subscriptions separately. [Access-control tests](https://github.com/Anchalpatil27/Fieldwork/blob/main/tests/entitlements.test.ts) cover which features each plan unlocks.
 - **Tech** — TypeScript · Next.js · PostgreSQL · Stripe
 
+**[Database Layering — 11 stages of database scaling](https://github.com/Anchalpatil27/database-layering)**
+
+- **What** — An adapted learning project that starts with a single PostgreSQL database and explores connection pooling, caching, read replicas, sharding, and regional routing.
+- **Impact** — Developers can run the same workload against different designs and compare latency and throughput using the [load-testing guide](https://github.com/Anchalpatil27/database-layering/blob/main/LOAD-TESTING.md).
+- **Tech** — Python · FastAPI · PostgreSQL · Redis · Docker · pytest
+
+**[Multi-Agentic AI — Content processing and chat](https://github.com/Anchalpatil27/multi-agentic-ai)**
+
+- **What** — A Kafka-based prototype with separate services for moderation, sentiment analysis, storage, and language model routing.
+- **Impact** — The [coordinator](https://github.com/Anchalpatil27/multi-agentic-ai/blob/main/agents/CoordinatorAgent/main.py) tracks each processing stage and can stop a submission when moderation rejects it. The [model router](https://github.com/Anchalpatil27/multi-agentic-ai/tree/main/agents/LLMRouterAgent) gives the services a common interface to hosted and local models.
+- **Tech** — Python · FastAPI · Kafka · PostgreSQL · MongoDB · Next.js
+
 **[Mini Kafka Broker — Message delivery and persistence](https://github.com/Anchalpatil27/Mini-kafka-Message-Broker)**
 
 - **What** — A single-node message broker with topics, consumer groups, batch reads, and long polling.
 - **Impact** — Each consumer group can read at its own pace and resume from a saved position after a restart. [Unit and integration tests](https://github.com/Anchalpatil27/Mini-kafka-Message-Broker/tree/main/tests) cover the broker and its API.
 - **Tech** — TypeScript · Node.js · Express · Jest
-
-**[College Handbook Q&A — Document search](https://github.com/Anchalpatil27/RAG_PROJECT)**
-
-- **What** — A question-answering app that indexes a college handbook and retrieves passages relevant to each question.
-- **Impact** — Students can ask questions in everyday language and get an answer based on the handbook without searching the full PDF manually.
-- **Tech** — Python · FastAPI · FAISS · HTML
 
 ## 💡 What I enjoy working on
 
